@@ -12,7 +12,8 @@
 
 
 ## ASP.NET Core
-### Def: **ASP.NET Core** is the new web framework from Microsoft. ASP.NET Core is the framework you want to use for web development with .NET
+### Def:
+ ASP.NET Core is an open source and cloud-optimized web framework for developing modern web applications that can be developed and run on Windows, Linux and the Mac.
 
 ### Sample Applications using ASP.NET MVC
 * Webmail using Telerik UI --> http://demos.telerik.com/aspnet-mvc/webmail/
