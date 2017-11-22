@@ -19,6 +19,11 @@
 ### Tutorial:
 https://www.tutorialspoint.com/asp.net_core/asp.net_core_new_project.htm
 
+# Design Pattern
+## MVC (Model-View-Controller)
+the Idee behind MVC can be see [hier](https://www.tutorialspoint.com/asp.net_core/asp.net_core_mvc_design_pattern.htm)
+* The view talks to a model
+* Model contains all the data that the view needs to display.
 
 ### Sample Applications using ASP.NET MVC
 * Webmail using Telerik UI --> http://demos.telerik.com/aspnet-mvc/webmail/
