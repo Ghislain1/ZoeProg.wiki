@@ -5,7 +5,10 @@
 ## HTML5
 
 ### HTML5-Events
-    e.g. onmousemove, onmouseout --> https://www.tutorialspoint.com/html5/html5_events.htm
+    * e.g. onmousemove
+    * onmouseout
+    *    more info under   https://www.tutorialspoint.com/html5/html5_events.htm
+
 
 
 ## ASP.NET MVC
