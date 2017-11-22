@@ -14,7 +14,7 @@
 
 ## ASP.NET Core
 ### Def:
- ASP.NET Core is an open source and cloud-optimized web framework for developing modern web applications that can be developed and run on Windows, Linux and the Mac.
+ ASP.NET Core is an open source and cloud-optimized [web framework](https://de.wikipedia.org/wiki/Webframework) for developing modern web applications that can be developed and run on Windows, Linux and the Mac.
 
 ### Tutorial:
 https://www.tutorialspoint.com/asp.net_core/asp.net_core_new_project.htm
