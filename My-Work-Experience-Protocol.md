@@ -12,6 +12,7 @@
 
 
 ## ASP.NET Core
+### Def: **ASP.NET Core** is the new web framework from Microsoft. ASP.NET Core is the framework you want to use for web development with .NET
 
 ### Sample Applications using ASP.NET MVC
 * Webmail using Telerik UI --> http://demos.telerik.com/aspnet-mvc/webmail/
