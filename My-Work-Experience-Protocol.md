@@ -11,7 +11,7 @@
 
 
 
-## ASP.NET MVC
+## ASP.NET Core
 
 ### Sample Applications using ASP.NET MVC
 * Webmail using Telerik UI --> http://demos.telerik.com/aspnet-mvc/webmail/
