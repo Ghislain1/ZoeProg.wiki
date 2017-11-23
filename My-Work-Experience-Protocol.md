@@ -25,8 +25,8 @@ The [API reference for ASP.NET Core](https://docs.microsoft.com/en-us/dotnet/api
 
 ### ASP.NET Core API Reference Source
 
-The [API reference for ASP.NET Core Source](https://docs.microsoft.com/en-us/dotnet/api/?view=aspnetcore-2.0)
-
+ To get API reference for ASP.NET Core Source you can use [dnSpy](https://github.com/0xd4d/dnSpy/releases)
+ by loading your .exe into it.
 ### Chat 
 
 The Chat for ASP.Net core can be done [here](https://gitter.im/aspnet/Home?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)    
