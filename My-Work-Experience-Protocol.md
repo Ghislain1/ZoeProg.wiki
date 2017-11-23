@@ -37,6 +37,9 @@ The [API reference for ASP.NET Core](https://docs.microsoft.com/en-us/dotnet/api
 
 The Chat for ASP.Net core can be done [here](https://gitter.im/aspnet/Home?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)    
 
+###   Findings  
+* [.NET Core VS .NET Framework](https://docs.microsoft.com/de-de/dotnet/standard/choosing-core-framework-server)
+ 
 ### Tutorial:
 https://www.tutorialspoint.com/asp.net_core/asp.net_core_new_project.htm
 
