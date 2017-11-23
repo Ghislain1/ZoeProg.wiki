@@ -40,6 +40,8 @@ The Chat for ASP.Net core can be done [here](https://gitter.im/aspnet/Home?utm_s
 ###   Findings  
 * [.NET Core VS .NET Framework](https://docs.microsoft.com/de-de/dotnet/standard/choosing-core-framework-server)
 * [Migrating:](https://docs.microsoft.com/en-us/aspnet/core/migration/1x-to-2x/) from ASP.NET Core 1.x to ASP.NET Core 2.0
+* [web API](https://github.com/aspnet/Docs/blob/master/aspnetcore/tutorials/first-web-api/_static/_webAPI.pdf) with ASP.NET Core
+
  
 ### Tutorial:
 https://www.tutorialspoint.com/asp.net_core/asp.net_core_new_project.htm
