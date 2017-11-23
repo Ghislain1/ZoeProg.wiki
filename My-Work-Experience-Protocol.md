@@ -19,7 +19,17 @@
 
 The Basic or Grundlage auf deutsch can be see [hier](https://docs.microsoft.com/de-de/aspnet/core/fundamentals/?tabs=aspnetcore2x)
 
-    
+### ASP.NET Core API Reference
+
+The [API reference for ASP.NET Core](https://docs.microsoft.com/en-us/dotnet/api/?view=aspnetcore-2.0) is a collection of classes or interfaces groupping in Namespace. Thoses Namespaces are also groupin in Assembies or dll.
+
+### ASP.NET Core API Reference Source
+
+The [API reference for ASP.NET Core Source](https://docs.microsoft.com/en-us/dotnet/api/?view=aspnetcore-2.0)
+
+### Chat 
+
+The Chat for ASP.Net core can be done [here](https://gitter.im/aspnet/Home?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)    
 
 ### Tutorial:
 https://www.tutorialspoint.com/asp.net_core/asp.net_core_new_project.htm
