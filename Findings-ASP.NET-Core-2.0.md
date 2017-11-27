@@ -6,3 +6,9 @@
 ### Registrieren Ihre eigenen Dienste
 #### Singleton-Lebensdauerdienste
 #### Bereichsbezogene Lebensdauerdienste
+
+##[Razor-Seiten](https://docs.microsoft.com/de-de/aspnet/core/tutorials/razor-pages/model)
+* Projektdateien und -ordner
+    * wwwroot
+    * Startup.cs
+* Hinzufügen eines Datenmodells
