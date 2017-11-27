@@ -12,3 +12,9 @@
     * wwwroot
     * Startup.cs
 * Hinzufügen eines Datenmodells
+
+
+## Kendo UI for JQuery
+* [Hosting Kendo UI in Your Project](https://docs.telerik.com/kendo-ui/intro/installation/getting-started#hosting-kendo-ui-in-your-project)
+    * Download the Bundles
+    * Add the CSS and JavaScript references.
