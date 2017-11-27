@@ -28,3 +28,6 @@
     * Bundles= Container of  above folder 
 * Add CSS and JavaScript References
 * Installing Bower Packages
+    * [Bower](https://de.wikipedia.org/wiki/Laubengang)
+* Kendo UI Controls
+    * [TABSTRIP](http://demos.telerik.com/kendo-ui/tabstrip/sortable-closable)
