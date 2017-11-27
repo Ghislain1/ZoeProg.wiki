@@ -27,3 +27,4 @@
          * typescript folder
     * Bundles= Container of  above folder 
 * Add CSS and JavaScript References
+* Installing Bower Packages
