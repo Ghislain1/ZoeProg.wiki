@@ -18,3 +18,10 @@
 * [Hosting Kendo UI in Your Project](https://docs.telerik.com/kendo-ui/intro/installation/getting-started#hosting-kendo-ui-in-your-project)
     * Download the Bundles
     * Add the CSS and JavaScript references.
+
+* [Installing KendoUI on Your PC](https://www.telerik.com/account/product-download?product=KENDOUICOMPLETE)
+    * Demo is inkl.
+    * Path = C:\Program Files (x86)\Progress\Kendo UI for jQuery R3 2017 Contains
+         * js Folder 
+         * sytle Folder
+         * typescript folder
