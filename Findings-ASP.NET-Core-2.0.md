@@ -25,3 +25,5 @@
          * js Folder 
          * sytle Folder
          * typescript folder
+    * Bundles= Container of  above folder 
+* Add CSS and JavaScript References
