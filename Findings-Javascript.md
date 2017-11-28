@@ -28,3 +28,18 @@
    + null --> trivial data types
    + undefined --> trivial data types
    + **composite data type** known as object.
+
+# JavaScript Variables
+  + Variables are declared with the **var**
+  + Multiple variables with the same var keyword --> var money, name;
+  + Storing a value in a variable is called variable initialization --> var name = "Ali";
+  + Global Variables
+  + Local Variables --> only within a function where it is defined
+  + Variable Names Reserved Words same as C#
+
+# JavaScript - Operators
+  + [Arithmetic Operators](https://www.tutorialspoint.com/javascript/javascript_operators.htm) --> %, ++, /
+  + [Comparison Operators](https://www.tutorialspoint.com/javascript/javascript_operators.htm) --> !=, <=, >
+  + Assignment Operators -->  +=, *= (Multiply and Assignment), /=
+  + Bitwise Operators -->
+  + typeof Operator
