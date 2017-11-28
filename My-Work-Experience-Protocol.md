@@ -1,5 +1,21 @@
 # Technologie & Language
 
+## [OpenUI5](http://openui5.org/index.html)
+    + OpenUI5 is an open source JavaScript UI library, maintained by SAP [more](http://openui5.org/features.html)
+
+
+
+## [GWT](http://www.gwtproject.org/doc/latest/tutorial/index.html)
+   + [Def](https://de.wikipedia.org/wiki/Google_Web_Toolkit) Das **Google Web Toolkit** (GWT) ist ein freies Webframework.
+
+
+## [JASON Formatter](https://jsonformatter.curiousconcept.com)
+   + [Def](https://jsonformatter.curiousconcept.com/#learn)
+   + [JSON](http://json.org)
+
+  
+
+
 ## WPF
 
 ## [HTML5](https://www.tutorialspoint.com/html5)
