@@ -20,3 +20,11 @@
         +  head>...  section.
         +  body> section
         + Script in an external file and then include in **head>...  **section.
+
+# JavaScript Datatypes
+   + Numbers, eg. 123, 120.50 etc.
+   + Strings of text e.g. "This text string" etc.
+   + Boolean e.g. true or false
+   + null --> trivial data types
+   + undefined --> trivial data types
+   + **composite data type** known as object.
