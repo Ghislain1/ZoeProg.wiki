@@ -1,2 +1,22 @@
 # Javascript Intro
    + JavaScript is a lightweight, interpreted programming language.
+   + Advantages of JavaScript
+   + Limitations of JavaScript
+   + JavaScript Development Tools
+      + Microsoft FrontPage
+      + Notepad
+
+# [JavaScript - Syntax](https://www.tutorialspoint.com/javascript/javascript_syntax.htm)
+   + script tag --> <script> </script>
+   + script tag attributes 
+      + Language 
+      + Type 
+   + Comments in JavaScript --> like in C#
+   + Turn On/Off JavaScript in Chrome, in Firefox,  in Opera --> enable javascript  browser.
+## Warning for Non-JavaScript Browsers --> <noscript> tag should be used.
+
+# Include JavaScript in HTML File
+   + we can include javascript in:
+        +  head>...  section.
+        +  body> section
+        + Script in an external file and then include in **head>...  **section.
