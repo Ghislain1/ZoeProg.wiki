@@ -43,3 +43,26 @@
   + Assignment Operators -->  +=, *= (Multiply and Assignment), /=
   + Bitwise Operators -->
   + typeof Operator
+
+
+# JavaScript - Functions
+   + Function Definition -->   _function_ _functionname_(parameter-list) {}
+   + Calling a Function -->  write the name of that function which you wann to call
+   + Function Parameters --> like in C#
+   + The return Statement --> simple write return
+
+# JavaScript - Events
+   + e.g. When the page loads, it is called an event
+   + Events are a part of the Document Object Model (DOM)
+   + [Events list](https://www.tutorialspoint.com/javascript/javascript_events.htm)
+
+
+# JavaScript - Objects 
+   + Object Properties --> e.g. "title" property of the document object
+   + Object Methods --> e.g. write() method of document object
+
+# [User-Defined Objects](https://www.tutorialspoint.com/javascript/javascript_objects.htm)
+   + The Object() Constructor --> Create the object
+   + Assign properties to the object same as C#
+   + Defining Methods for an Object and  Assign that method as property.
+   + The 'with' Keyword??
