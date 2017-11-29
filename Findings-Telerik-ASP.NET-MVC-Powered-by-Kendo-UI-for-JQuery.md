@@ -15,3 +15,20 @@
     * [Bower](https://de.wikipedia.org/wiki/Laubengang)
 * Kendo UI Controls
     * [TABSTRIP](http://demos.telerik.com/kendo-ui/tabstrip/sortable-closable)
+
+## Telerik UI for ASP.NET MVC(server-side) [doc](https://docs.telerik.com/aspnet-mvc/introduction)
+* Download & Installation
+    + Contents after installation (js, styles, scr, wrapers-Folder)
+    + MVC5 ---> R3 2017 SP2 has been installed
+    + location= C:\Program Files (x86)\Progress\UI for ASP.NET MVC<version>
+
+* Running the Sample Application
+   + Go to the installation directory of Telerik UI for ASP.NET MVC
+   + Load any project
+   + Press CTRL+F5 to build and run the application.
+   + [Example of App](https://github.com/telerik/kendoui-northwind-dashboard)
+
+* [Upgrade](https://docs.telerik.com/aspnet-mvc/introduction)
+   + Automatic Upgrade
+   + Manual Upgrade
+   + Troubleshooting
