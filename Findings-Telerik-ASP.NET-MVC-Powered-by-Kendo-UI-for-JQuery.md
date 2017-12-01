@@ -14,6 +14,24 @@
          * typescript folder
     * Bundles= Container of  above folder 
 * Add CSS and JavaScript References
+
+* [Configuration of Kendo Ui for Asp.Net Core VS2017](https://docs.telerik.com/aspnet-core/getting-started/getting-started)
+    * Create ASP.NET Core Project
+    * Add NuGet Packages  conditions: [Telerik NuGet Private Feed](https://docs.telerik.com/aspnet-mvc/getting-started/nuget-install#set-up-nuget-package-source)
+    * Install NuGet Packages
+    * Add Telerik.UI.for.AspNet.Core package --> look  project.json (for VS2015) or csproj (for VS2017)  if is there
+    * Registry 2 ways in  ConfigureServices ();
+    * Registry the middleware  app.UseKendo(env);
+    * Import the Kendo.Mvc.UI namespace in ~/Views/_ViewImports.cshtml through @using Kendo.Mvc.UI.
+    * Copy the Kendo UI client-side resources ( 2 approaches)
+        * Manual installation
+        * Bower package installation
+    * Register the Kendo UI styles and scripts in ~/Views/Shared/_Layout.cshtml.
+    * Use a Kendo UI widget 
+
+
+
+
 * [Installing Bower Packages for JQuery](https://docs.telerik.com/kendo-ui/intro/installation/bower-install)
     * [Bower](https://de.wikipedia.org/wiki/Laubengang)
     * Bower is a Neuget Package tool cmd for client-side app
