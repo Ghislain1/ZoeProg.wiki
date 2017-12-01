@@ -2,6 +2,9 @@
 * [Hosting Kendo UI in Your Project](https://docs.telerik.com/kendo-ui/intro/installation/getting-started#hosting-kendo-ui-in-your-project)
     * Download the Bundles
     * Add the CSS and JavaScript references.
+        * copy them(js,styles) to your web application root directory.
+        * Include the Kendo UI JavaScript and CSS files in the head tag of your HTML document.
+        + Initialize a Widget.--> controls here is called Widget e.g. DataPick Widget
 
 * [Installing KendoUI on Your PC](https://www.telerik.com/account/product-download?product=KENDOUICOMPLETE)
     * Demo is inkl.
