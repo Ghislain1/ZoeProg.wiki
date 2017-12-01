@@ -14,8 +14,11 @@
          * typescript folder
     * Bundles= Container of  above folder 
 * Add CSS and JavaScript References
-* Installing Bower Packages
+* Installing Bower Packages for JQuery
     * [Bower](https://de.wikipedia.org/wiki/Laubengang)
+    * Bower is a Neuget Package tool cmd for client-side app
+    * Bower is container of framework like kendo.ui
+    * required git and bower should be installed.
 * Kendo UI Controls
     * [TABSTRIP](http://demos.telerik.com/kendo-ui/tabstrip/sortable-closable)
 
