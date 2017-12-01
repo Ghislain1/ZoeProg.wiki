@@ -18,7 +18,10 @@
     * [Bower](https://de.wikipedia.org/wiki/Laubengang)
     * Bower is a Neuget Package tool cmd for client-side app
     * Bower is container of framework like kendo.ui
-    * required git and bower should be installed.
+    * required git ,bower and Node.js should be installed.
+    * Bower is a popular package manager for the web that handles frameworks, libraries, assets, and utilities.
+    * [Node.js ?](https://nodejs.org/en/)
+    
 * Kendo UI Controls
     * [TABSTRIP](http://demos.telerik.com/kendo-ui/tabstrip/sortable-closable)
 
