@@ -7,6 +7,31 @@
 #### Singleton-Lebensdauerdienste
 #### Bereichsbezogene Lebensdauerdienste
 
+## [Middleware==Middlewarepipeline](https://docs.microsoft.com/de-de/aspnet/core/fundamentals/middleware?tabs=aspnetcore2x)
+### Wozu?
+   + zum Verarbeiten von Anforderungen und Antworten
+   + **Anforderung Delegaten** werden verwendet, um die Pipeline zu erstellen
+
+### Erstellen eine middlewarepipeline mit IApplicationBuilder
+   + In der Methode Configure()
+   + Ausführen--> Run() 
+   + Zuordnung --> Map, MapWhen()
+   + Verwenden --> Use()
+   + Middleware-Komponenten e.g. Ausnahme/Fehlerbehandlung, MVC
+
+### Sortieren==Die Reihenfolge der  Middleware-Komponenten
+   + Ausnahme/Fehlerbehandlung
+   + Statische Dateiserver
+   + Authentifizierung
+   + MVC 
+
+### Schreiben von middleware
+   + Middleware-Delegat in einer Klasse und Erweiterungsmethode macht die Middleware über IApplicationBuilder
+   + e.g. RequestCultureMiddleware  und RequestCultureMiddlewareExtensions
+   +
+
+### Abhängigkeiten pro Anforderung?
+
 ##[Razor-Seiten](https://docs.microsoft.com/de-de/aspnet/core/tutorials/razor-pages/model)
 * Projektdateien und -ordner
     * wwwroot
