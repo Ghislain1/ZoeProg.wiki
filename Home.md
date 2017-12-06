@@ -22,3 +22,4 @@
 
 # Visual Studio Code (IDE for front-end designers)
  + [Docs](https://code.visualstudio.com/updates/v1_18)
+ + [Get Started](https://code.visualstudio.com/docs/languages/html)
