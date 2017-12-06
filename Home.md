@@ -12,4 +12,13 @@
   + Great for: Iterating arrays, objects, & strings Manipulating & testing values Creating composite functions
 
 # Underscorejs for JS (CCC)
+ + Underscore  provides a whole mess of useful functional programming helpers without extending any built-in objects
  + 
+
+
+#  Codepen IDE for front-end designers(IDE Online)
+  + [Getting Started](https://codepen.io/hello/)
+  + Write HTML, CSS, and JavaScript and get a real-time preview
+
+# Visual Studio Code (IDE for front-end designers)
+ + [Docs](https://code.visualstudio.com/updates/v1_18)
