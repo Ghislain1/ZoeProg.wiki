@@ -12,7 +12,7 @@
    + Definition?
    + Difference?
 ## Front-End Web-Framework
-   + [Angular ](https://angular.io)
+   + [Angular ](https://angular.io) --> using typescript synthax
    + [ASP.NET](https://www.asp.net/get-started) --> Razor synthax
 ## Front-End UI-Framework
    + [bootstrap](http://getbootstrap.com)
