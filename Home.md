@@ -8,10 +8,10 @@
   + [Theorie 2]()
 
  
-# Front-End Webframework & Front-End UI-Framework
+# Front-End Web-Framework & Front-End UI-Framework
    + Definition?
    + Difference?
-## Front-End Webframework
+## Front-End Web-Framework
    + [Angular ](https://angular.io)
    + [ASP.NET] (https://www.asp.net/get-started) --> Razor synthax
 ## Front-End UI-Framework
