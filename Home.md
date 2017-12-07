@@ -7,6 +7,16 @@
   + [Theorie 1](http://prismlibrary.readthedocs.io/en/latest/WPF/01-Introduction/)
   + [Theorie 2]()
 
+ 
+# Front-End Webframework & Front-End UI-Framework
+   + Definition?
+   + Difference?
+## Front-End Webframework
+   + [Angular ](https://angular.io)
+   + [ASP.NET] (https://www.asp.net/get-started) --> Razor synthax
+## Front-End UI-Framework
+   + [bootstrap](http://getbootstrap.com)
+
 # Lodash for Javascript & JSON (CCC)
   + A modern JavaScript utility library delivering modularity, performance & extras.
   + Great for: Iterating arrays, objects, & strings Manipulating & testing values Creating composite functions
