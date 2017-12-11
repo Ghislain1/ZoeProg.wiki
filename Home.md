@@ -7,6 +7,11 @@
   + [Theorie 1](http://prismlibrary.readthedocs.io/en/latest/WPF/01-Introduction/)
   + [Theorie 2]()
 
+# Powershell   
+  + [Was ist Powershell]()
+  + [Warum Powershell](http://powershellpraxis.de/index.php/excel-com)
+  + [Arten von Kommandos](https://www.youtube.com/watch?v=_lBDkRNovcw)
+
  
 # Front-End Web-Framework & Front-End UI-Framework
    + Definition?
