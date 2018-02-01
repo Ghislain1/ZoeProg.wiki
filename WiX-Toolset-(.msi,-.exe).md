@@ -15,3 +15,5 @@
 * Events and Actions
     - e.g. After='AppSearch'
     - e.g. After='InstallFinalize'
+* [Mergers](https://www.firegiant.com/wix/tutorial/upgrades-and-modularization/mergers/)
+
