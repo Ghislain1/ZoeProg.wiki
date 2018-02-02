@@ -1,0 +1,26 @@
+# Intro
+
+# Angular Router & Navigation
+* [Intro]()
+* [Router event](https://angular.io/guide/router#router-events) ??
+* RouterLink ??
+
+# [Sample App 1](https://stackblitz.com/angular/angnkjpkakn?file=src%2Fapp%2Fheroes%2Fhero.service.ts)
+* Organizing the application features into modules.
+* Navigating to a component
+* Passing ID id while routing to 
+* Checking route access
+* Checking child route access
+* Ask permission to discard unsaved changes
+* Pre-fetching route data
+* Lazy loading feature modules.
+* Check before loading feature module assets).
+
+# [Sample App 2]
+* Casting xml file to json file
+* Using xml2js -g Package
+* import * as xml2js from 'xml2js';
+* headers = new Headers({'Content-Type': 'application/x-www-form-urlencoded' });
+* using RequestOptions class 
+
+
