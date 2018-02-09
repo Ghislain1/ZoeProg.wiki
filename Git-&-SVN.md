@@ -1,0 +1,32 @@
+# Intro
+
+# Trick
+- git < verb > (e.g. git init, git clone, git add)
+
+# [Git Setup](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
+- Your Identity
+- Checking Your Settings
+
+# [Getting Help]()
+- git help <verb> (e.g git help config)
+- git add -h (hier h is alias for --help)---> git add --help
+
+# Getting a Git Repository
+- Initializing a Repository in an Existing Directory --->  git init
+- Cloning an Existing Repository
+
+# [Recording Changes to the Repository ??](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository)
+- Checking the Status of Your Files
+- Tracking New Files
+- Staging Modified Files
+- Short Status
+- Ignoring Files
+- Viewing Your Staged and Unstaged Changes
+- Committing Your Changes
+- Skipping the Staging Area
+- Removing Files
+- Moving Files
+
+# [Viewing the Commit History ??](https://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History)
+- Limiting Log Output
+- git log 
