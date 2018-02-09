@@ -1,0 +1,20 @@
+# Intro
+![](C:\Users\GhislainZeleu\Pictures\Saved Pictures\WebAPIPrinzip)
+
+- Web-Api
+
+# Motivation
+
+# Terminologie
+   - Der **Client** ist das Medium, das die Web-API nutzt (mobile App, Browser und e.g PostmanAPI Dev)
+   - Ein **Modell** ist ein Objekt, das die Daten in der App darstellt.
+   - Ein **Controller** ist ein Objekt, das HTTP-Anforderungen verarbeitet und die HTTP-Antwort erstellt.
+
+   - In-Memory Database?
+   - [PostmanAPI](https://www.getpostman.com) ??
+   - [Hello Web API](https://docs.microsoft.com/de-de/aspnet/core/tutorials/first-web-api)
+
+# Erstellen einer Web-API
+   - Diagramm für den Grundentwurf einer App.
+   - Erforderliche Komponenten (Welche Komponente braucht man um WEB-API zu erstellen)
+   - 
