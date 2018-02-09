@@ -22,7 +22,7 @@
 - Short Status
 - Ignoring Files
 - Viewing Your Staged and Unstaged Changes
-- Committing Your Changes
+- Committing Your Changes(e.g. git commit -m "First commit")
 - Skipping the Staging Area
 - Removing Files
 - Moving Files
