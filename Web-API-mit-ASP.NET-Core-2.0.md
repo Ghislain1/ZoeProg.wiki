@@ -1,5 +1,5 @@
 # Intro
-![](C:\Users\GhislainZeleu\Pictures\Saved Pictures\WebAPIPrinzip)
+ !
 
 - Web-Api
 
@@ -13,8 +13,14 @@
    - In-Memory Database?
    - [PostmanAPI](https://www.getpostman.com) ??
    - [Hello Web API](https://docs.microsoft.com/de-de/aspnet/core/tutorials/first-web-api)
+   - CRUD-Vorgänge ??
+   -
 
 # Erstellen einer Web-API
    - Diagramm für den Grundentwurf einer App.
    - Erforderliche Komponenten (Welche Komponente braucht man um WEB-API zu erstellen)
-   - 
+   - Projekt erstellen mit VS2017
+   - Hinzufügen einer Modellklasse( e.g. TodoItem)
+   - Erstellen des Datenbankkontexts (e.g TodoContext )
+   - [DataContext registrieren](https://docs.microsoft.com/de-de/aspnet/core/tutorials/first-web-api#register-the-database-context)
+   - CRUD-Vorgänge in Postman??
