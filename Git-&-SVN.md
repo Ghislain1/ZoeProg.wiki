@@ -2,6 +2,11 @@
 
 # Trick
 - git < verb > (e.g. git init, git clone, git add)
+- [Git Extension](https://git-extensions-documentation.readthedocs.io/en/latest/index.html)
+          
+    - [Standalone UI](http://gitextensions.github.io)
+    -  [Source Code ](https://github.com/gitextensions/gitextensions)
+    
 
 # [Git Setup](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
 - Your Identity
