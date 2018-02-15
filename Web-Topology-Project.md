@@ -3,8 +3,15 @@
 
 ## Helping you select an MV* framework for Diagram
 - [Dojo](http://dojotoolkit.org/documentation/tutorials/1.10/gfx/index.html)
-- []
+- [SAPUI5](https://sapui5.netweaver.ondemand.com/sdk/#/entity/sap.viz.ui5.controls.VizFrame)
 
+
+## Terms and Vocabularies
+- <b>Scalable</b> javascript framework ? Unter <b> Skalierbarkeit </b> versteht man die Fähigkeit eines Systems, Netzwerk oder Prozesses  zur Größenveränderung
+
+- Als <b>Toolkit</b> bezeichnet man eine Sammlung unterschiedlicher Werkzeuge, die für einen spezialisierten Einsatzzweck hergestellt, benutzt und häufig auch gemeinsam aufbewahrt werden.
+
+- UI Development Toolkit (e.g. SAPUI5, KendoUI)
 
 ### How to start
 
