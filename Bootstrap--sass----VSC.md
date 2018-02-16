@@ -1,5 +1,4 @@
-#  Bootstrap
-## Einführung
+#  Bootstrap Einführung
    + [Bootstrap](https://getbootstrap.com) is ein  <b>Toolkit</b> for developing with HTML, CSS, and JS.
    + JavaScript of Bootstrap contains:
         + JS(JavaScript plugins built on jQuery) alle files <b> *.js </b>
@@ -7,6 +6,12 @@
         + Data attributes (e.g. data-api)
    + <b>CSS of Bootstrap </b> contains:
         + class value ( e.g. class="list-group")
+
+# Getting started
+   + [MaxCDN](https://www.w3schools.com/bootstrap4/bootstrap_get_started.asp) provides CDN support for Bootstrap's CSS and JavaScript
+   + [BS-Color](https://www.w3schools.com/bootstrap4/bootstrap_colors.asp) not normale colors.
+   +
+
 
 #  [SASS](http://sass-lang.com/documentation/file.SASS_REFERENCE.html)
 ## Einführung
