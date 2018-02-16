@@ -66,3 +66,29 @@
    + Assign properties to the object same as C#
    + Defining Methods for an Object and  Assign that method as property.
    + The 'with' Keyword??
+
+# JavaScript - Cookies
+   + [Cookies](https://de.wikipedia.org/wiki/HTTP-Cookie) is Data information
+   + Cookies Information or data are <b>Expires</b>, <b>Domain </b>,<b>Path </b>,<b>Secure </b> <b> Name</b>
+   + Cookies e.g. (Chrome F12 + Application Tab)
+
+# JavaScript - Dialog Boxes
+   + Alert Dialog Box (e.g. alert("This is a warning message!"); <b>alert() </b>
+   + Confirmation Dialog Box( e.g. confirm("Do you want to continue ?"); <b>confirm() </b>
+   + Prompt Dialog Box (e.g. prompt("Enter your name : ", "your name here"); <b>prompt() </b>
+
+# JavaScript - Void Keyword
+   + Thre usecase of void [here](https://www.tutorialspoint.com/javascript/javascript_void_keyword.htm)
+   + print a page (e.g. window.print())
+
+# JavaScript Native Objects
+   + The Strings Object( e.g. val = new String(string)  [his Methodes](https://www.tutorialspoint.com/javascript/javascript_strings_object.htm)
+   + JavaScript [Array Object](https://www.tutorialspoint.com/javascript/javascript_arrays_object.htm) (e.g. var fruits = new Array( "apple", "orange", "mango" )
+   + Expressions and [RegExp Object](https://www.tutorialspoint.com/javascript/javascript_regexp_object.htm) (e.g. var pattern = new RegExp(pattern, attributes)
+ 
+# JavaScript - Document Object Model or DOM
+   + [DOM Intro](https://www.tutorialspoint.com/javascript/javascript_html_dom.htm)
+
+# [JavaScript -Klausure](https://www.tutorialspoint.com/javascript/javascript_questions_answers.htm)
+   + [Javascript Online Quiz](https://www.tutorialspoint.com/javascript/javascript_online_quiz.htm)
+   + [Javascript Online Test](https://www.tutorialspoint.com/javascript/javascript_online_test.htm)
