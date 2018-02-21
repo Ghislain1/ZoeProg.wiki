@@ -1,6 +1,8 @@
 # Welcome to TopoEditorTool developer trac 
 ## List of JavaScript Library
 - [mindfusion](https://mindfusion.eu/javascript-diagram.html)
+- [GOJS](https://gojs.net/latest/samples/shopFloorMonitor.html)
+- [joinjs](https://github.com/clientIO/joint)
 
 ## Helping you select an MV* framework for Diagram
 - [Dojo](http://dojotoolkit.org/documentation/tutorials/1.10/gfx/index.html)
