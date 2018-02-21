@@ -1,5 +1,6 @@
 # Welcome to TopoEditorTool developer trac 
-## Developer Guidelines and Howtos 
+## List of JavaScript Library
+- [mindfusion](https://mindfusion.eu/javascript-diagram.html)
 
 ## Helping you select an MV* framework for Diagram
 - [Dojo](http://dojotoolkit.org/documentation/tutorials/1.10/gfx/index.html)
