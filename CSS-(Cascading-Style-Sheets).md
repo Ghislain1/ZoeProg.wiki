@@ -38,6 +38,7 @@
 
 # CSS Value of Properties
 +  <b>fixed</b> (will not scroll with the rest of the page)
++ [Bsp.](https://rawgit.com/TelerikAcademy/CSS/master/Topics/03.%20CSS-Layout/slides/index.html#/10/6)
 
 # CSS  Shorthand property
 + To <b>shorten</b> the code, it is also possible to specify all the background properties in one single property.
@@ -49,4 +50,8 @@
 
 # The CSS Box Model??
 * [WAS](https://www.w3schools.com/css/css_boxmodel.asp)
+
+# Website Layout
++ A website is often divided into headers, menus, content and a footer
++ [Bps](https://www.w3schools.com/css/css_website_layout.asp)
 
