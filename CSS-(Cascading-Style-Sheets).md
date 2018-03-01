@@ -33,3 +33,20 @@
 + [140 color names](https://www.w3schools.com/cssref/css_colors.asp)
 + Color Name <=> 	HEX
 
+# CSS Entities
++ [was?](https://www.w3schools.com/cssref/css_entities.asp)
+
+# CSS Value of Properties
++  <b>fixed</b> (will not scroll with the rest of the page)
+
+# CSS  Shorthand property
++ To <b>shorten</b> the code, it is also possible to specify all the background properties in one single property.
++ e.g.  <b>Background </b> When using the shorthand property the order of the property values is important
++ background: #ffffff url("img_tree.png") no-repeat right top;--> 5 Values
+
+# CSS Borders??
+* [WAS](https://www.w3schools.com/css/css_border.asp)
+
+# The CSS Box Model??
+* [WAS](https://www.w3schools.com/css/css_boxmodel.asp)
+
