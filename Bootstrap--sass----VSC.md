@@ -33,4 +33,18 @@
 # jquery 
 # popper.js
 
+# [Bootstrap with Angular](https://medium.com/codingthesmartway-com-blog/using-bootstrap-with-angular-c83c3cee3f4a)
++ <b>Steps to reproduce:</b>
+    + Setting Up An Angular Project With Angular CLI
+    + Adding Bootstrap From CDN or Install Bootstrap --> wo?-->bootstrap.min.css
+    + Adding Bootstrap <b>Script</b> From CDN --> wo ? --> bootstrap.min.js
+    + Adding Jquery <b>Script</b> From CDN ---> wo ? --> jquery-3.1.1.min.js
+    + Design your  app.component.html 
+    + Watch [Themen](https://bootswatch.com/default/)
+
+# [Using Ng-Bootstrap]
++ Ng-Bootstrap ist ein Module..
++ Ng-Bootstrap ist eine Collection von Component und Directive und  Templates und meta data wie Module
++ npm install --save @ng-bootstrap/ng-bootstrap
+
 
