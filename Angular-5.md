@@ -1,6 +1,9 @@
 # Intro
 * [Json To typeScript](http://json2ts.com): generate TypeScript interfaces from JSON
 * [KochBuch Angular5 + TypeScript](https://leanpub.com/angular2kochbuch/read) : shows Technik of Typescript wrtitting in german Language
+* CMD
+   + netstat -a -n -o -->  alle öffneten Ports listen
+   + taskkill /PID typeyourPIDhere /F --> kill the port to gegebene PID
 
 # Angular Router & Navigation
 * [Intro]()
