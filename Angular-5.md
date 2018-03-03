@@ -5,6 +5,8 @@
    + netstat -a -n -o -->  alle öffneten Ports listen
    + taskkill /PID typeyourPIDhere /F --> kill the port to gegebene PID
 
++[Documentation](https://compodoc.github.io/website/guides/usage.html) docu tool for angular project <b>compodoc </b>
+
 # Angular Router & Navigation
 * [Intro]()
 * [Router event](https://angular.io/guide/router#router-events) ??
