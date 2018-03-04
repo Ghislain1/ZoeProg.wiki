@@ -35,3 +35,7 @@
 # [Viewing the Commit History ??](https://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History)
 - Limiting Log Output
 - git log 
+
+# Adding an existing project to GitHub using the command line
+- 10 Steps
+- [here](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/) are steps for it
