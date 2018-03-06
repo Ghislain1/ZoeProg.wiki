@@ -7,6 +7,15 @@
 
 + [Documentation](https://compodoc.github.io/website/guides/usage.html) docu tool for angular project <b>compodoc </b>
 
+# Angular Http
++  [Sample](https://stackblitz.com/angular/vkgrmldnoqnv) how to use  Http in Angualr ?
+    +  Getting JSON data
+    +  Type-checking the response ?
+    + Reading the full response
+    + Error handling
+    + retry()
+
+
 # Angular Router & Navigation
 * [Intro]()
 * [Router event](https://angular.io/guide/router#router-events) ??
