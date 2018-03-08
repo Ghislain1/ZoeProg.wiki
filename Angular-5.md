@@ -7,6 +7,15 @@
 
 + [Documentation](https://compodoc.github.io/website/guides/usage.html) docu tool for angular project <b>compodoc </b>
 
+# Component Communication 
++ [Theorie](https://angular.io/guide/component-interaction)
++ [Example](https://stackblitz.com/angular/bapdrpyjjxa?file)
+
+# DI( Service in Angular)
++ [Theorie](https://angular.io/guide/dependency-injection)
++ [Example](https://stackblitz.com/angular/xxdodjpegjm?file)
+
+
 # Angular Http
 +  [Sample](https://stackblitz.com/angular/vkgrmldnoqnv) how to use  Http in Angualr ?
     +  Getting JSON data
