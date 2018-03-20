@@ -7,6 +7,17 @@
     - [Standalone UI](http://gitextensions.github.io)
     -  [Source Code ](https://github.com/gitextensions/gitextensions)
     
+# [Working with Remotes](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes)
+- was ist Remote repositories??
+- Remote repositories are versions of your project that are hosted on the Internet 
+- Pushing and Pulling data to Remote?
+- Remote repositories can be on your local machine
+- Showing Your Remotes --> git remote or git remote -v
+- Adding Remote Repositories --> git remote add <shortname> <url>
+- Fetching and Pulling from Your Remotes --> git fetch <remote>
+- Pushing to Your Remotes --> $ git push origin master
+- Inspecting a Remote??(If you want to see more information about a particular remote) --> git remote show origin
+- Renaming and Removing Remotes --> git remote rename pb paul Or git remote <b>remove</b> paul
 
 # [Git Setup](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
 - Your Identity
