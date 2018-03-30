@@ -7,6 +7,14 @@
 
 + [Documentation](https://compodoc.github.io/website/guides/usage.html) docu tool for angular project <b>compodoc </b>
 
+# Used Libraries for Angular
++ [NGXS](https://ngxs.gitbooks.io/ngxs/content/introduction/why.html)
+   + What is state?
+   + h
++ []()
+   + ok
+
+
 # Component Communication 
 + [Theorie](https://angular.io/guide/component-interaction)
 + [Example](https://stackblitz.com/angular/bapdrpyjjxa?file)
