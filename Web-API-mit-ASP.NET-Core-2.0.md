@@ -14,6 +14,10 @@
    - [PostmanAPI](https://www.getpostman.com) ??
    - [Hello Web API](https://docs.microsoft.com/de-de/aspnet/core/tutorials/first-web-api)
    - CRUD-Vorgänge ??
+  
+# Erstellen einer SPA mit ASP.NET Web-API und Angular.js
+   - [Intro](https://docs.microsoft.com/de-de/aspnet/web-api/overview/getting-started-with-aspnet-web-api/build-a-single-page-application-spa-with-aspnet-web-api-and-angularjs#overview)
+   - [code](https://github.com/Microsoft-Web/WebCampTrainingKit/releases)
    -
 
 # Erstellen einer Web-API
