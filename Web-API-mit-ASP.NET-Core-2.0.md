@@ -18,7 +18,7 @@
 # Erstellen einer SPA mit ASP.NET Web-API und Angular.js
    - [Intro](https://docs.microsoft.com/de-de/aspnet/web-api/overview/getting-started-with-aspnet-web-api/build-a-single-page-application-spa-with-aspnet-web-api-and-angularjs#overview)
    - [code](https://github.com/Microsoft-Web/WebCampTrainingKit/releases)
-   -
+   - [SPA Vorlage](https://docs.microsoft.com/de-de/aspnet/core/spa/angular?tabs=visual-studio) using Angular
 
 # Erstellen einer Web-API
    - Diagramm für den Grundentwurf einer App.
