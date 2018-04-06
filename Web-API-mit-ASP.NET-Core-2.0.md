@@ -19,6 +19,12 @@
    - [Intro](https://docs.microsoft.com/de-de/aspnet/web-api/overview/getting-started-with-aspnet-web-api/build-a-single-page-application-spa-with-aspnet-web-api-and-angularjs#overview)
    - [code](https://github.com/Microsoft-Web/WebCampTrainingKit/releases)
    - [SPA Vorlage](https://docs.microsoft.com/de-de/aspnet/core/spa/angular?tabs=visual-studio) using Angular
+      - Fügen Sie Seiten, Bilder, Stile, Module, usw. an.
+      - Führen Sie Befehle ng
+      - Installieren Sie Npm-Pakete
+      - Veröffentlichen und Bereitstellen
+      - Unabhängig ausgeführt "Ng Serve"  und <b> dotnet new angular </b>
+      - Serverseitiges rendering(<b> SSR </b>)
 
 # Erstellen einer Web-API
    - Diagramm für den Grundentwurf einer App.
