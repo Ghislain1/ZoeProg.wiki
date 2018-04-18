@@ -4,6 +4,9 @@
 - Was ist CLI(command-line interface, CLI))?
 - DotNet CLI exmaple ? dotnet run dotnet build, dotnet clean  in Projekebene.
 
+- Erweiterungen des <b>CSPROJ-Formats </b> für .NET Core
+- [CSPROJ-Formats ?](https://docs.microsoft.com/de-de/dotnet/core/tools/csproj)
+
 - Web-Api
 
 # Motivation
