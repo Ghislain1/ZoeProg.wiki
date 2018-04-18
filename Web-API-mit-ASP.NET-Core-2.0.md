@@ -1,5 +1,8 @@
 # Intro
- !
+- DotNet Command
+- [Command](https://docs.microsoft.com/de-de/dotnet/core/tools/?tabs=netcore2x)
+- Was ist CLI(command-line interface, CLI))?
+- DotNet CLI exmaple ? dotnet run dotnet build, dotnet clean  in Projekebene.
 
 - Web-Api
 
