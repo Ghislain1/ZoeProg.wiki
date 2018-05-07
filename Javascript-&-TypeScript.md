@@ -1,3 +1,6 @@
+# [Exercise](http://exercism.io/languages/javascript/about)
+   + What the hell is that Exercism?
+
 # Javascript Intro
    + JavaScript is a lightweight, interpreted programming language.
    + Advantages of JavaScript
