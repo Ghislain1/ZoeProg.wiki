@@ -44,6 +44,10 @@
   + Bitwise Operators -->
   + typeof Operator
 
+# How To Use Array Methods in JavaScript: Iteration Methods
+  + forEach() map() filter()  reduce() find() 
+  + [findIndex()](https://www.digitalocean.com/community/tutorials/how-to-use-array-methods-in-javascript-iteration-methods)
+
 
 # JavaScript - Functions
    + Function Definition -->   _function_ _functionname_(parameter-list) {}
