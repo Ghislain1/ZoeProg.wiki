@@ -1,0 +1,12 @@
+# Intro
+   * From CMD  by typing unter CMD only Powershell.exe
+   * All you  can do with click can be done with Powershell
+   * Powershell Command List
+   * Learning it [Powershell with pleasure](https://docs.microsoft.com/en-us/powershell/)
+
+# Def
+  * Windows PowerShell & PowerShell 
+
+# Grundlegendes zu wichtigen Windows PowerShell-Konzepten???
+
+#
