@@ -1,5 +1,6 @@
 # [Exercise](http://exercism.io/languages/javascript/about)
    + What the hell is that Exercism?
+   + What is [Javascript Übung Online](http://www.jshero.net/success.html) ?
 
 # Javascript Intro
    + JavaScript is a lightweight, interpreted programming language.
