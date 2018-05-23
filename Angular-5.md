@@ -1,3 +1,8 @@
+# Best resources
+* [Resources](https://angular.io/resources)
+* [Best of all] (https://angular.io/resources)
+
+
 # Intro
 * [Json To typeScript](http://json2ts.com): generate TypeScript interfaces from JSON
 * [KochBuch Angular5 + TypeScript](https://leanpub.com/angular2kochbuch/read) : shows Technik of Typescript wrtitting in german Language
