@@ -1,6 +1,6 @@
 # Best resources
 * [Resources](https://angular.io/resources)
-* [Best of all] (https://angular.io/resources)
+* [Best of all](https://angular.io/resources)
 
 
 # Intro
