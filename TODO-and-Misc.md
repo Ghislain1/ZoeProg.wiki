@@ -7,3 +7,5 @@
 - [Jobben 2](https://www.ingenieur.de/firmenpraesentationen/)
 # Command Reference
    - [List of choco Command](https://github.com/chocolatey/choco/wiki/CommandsReference)
+# To read for each Company
+   - [Wie gut ist eine Firma reich](https://www.bundesanzeiger.de/ebanzwww/wexsservlet)
