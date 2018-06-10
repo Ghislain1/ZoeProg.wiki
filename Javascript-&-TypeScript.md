@@ -15,6 +15,58 @@
    + script tag attributes 
       + Language 
       + Type 
+
+# For Expert should know 
+Übersicht über das Themengebiet
+
+    Programmier-Paradigmen in JavaScript
+    Herausforderung „Tragfähige Architektur"
+    Aktuelle Trends
+
+Objektorientierte Programmierung in JavaScript
+
+    Objekte, Eigenschaften und Methoden
+    Konstruktor-Funktionen
+    Prototypische Vererbung
+    „Klassische“ Vererbung
+
+Funktionale Programmierung in JavaScript
+
+    Die Funktion als First Class Citicen
+    Eigenschaften des Funktionsobjekts
+    Scope
+    Closures
+
+Bausteine für die Anwendungsentwicklung
+
+    String-Verarbeitung mit Regulären Ausdrücken
+    Exceptions und effektives Fehler-Management
+    Web Workers: Multithreading für JavaScript
+    Daten mit Local Storage im Browser speichern
+    File API und FileReader API
+    Clipboard API
+    Web Sockets API
+
+Bausteine für die Architektur
+
+    Modell-View-Controller-Architektur in Javascript
+    Webseiten im Single-Page-Stil
+    AJAX-Kommunikation
+    RESTful Services in der JavaScript-Anwendung
+
+Bibliotheken und Frameworks
+
+    Bibliotheken zur DOM-Manipulation
+    Widget-Toolkits
+    Frameworks für komplexe Anwendungen
+    Beispiel-Implementierungen mit ausgewählten Bibliotheken und Frameworks
+
+Optimierung des Software Development Lifecycle
+
+    Logging mit JavaScript
+    Debugging: Werkzeuge und Techniken für die Fehlersuche
+    Unit-Testing mit JavaScript
+    Werkzeuge für die kollaborative Entwicklung
    + Comments in JavaScript --> like in C#
    + Turn On/Off JavaScript in Chrome, in Firefox,  in Opera --> enable javascript  browser.
 ## Warning for Non-JavaScript Browsers --> <noscript> tag should be used.
