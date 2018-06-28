@@ -2,6 +2,7 @@
 
 # Trick
 - git < verb > (e.g. git init, git clone, git add)
+-  git stash save --keep-index ---->    Discard <b>unstaged</b> changes in Git!
 - [Git Extension](https://git-extensions-documentation.readthedocs.io/en/latest/index.html)
           
     - [Standalone UI](http://gitextensions.github.io)
